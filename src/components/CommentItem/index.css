@@ -1,0 +1,108 @@
+.amber {
+  background-color: #f59e0b;
+}
+
+.blue {
+  background-color: #0b69ff;
+}
+
+.orange {
+  background-color: #f97316;
+}
+
+.emerald {
+  background-color: #10b981;
+}
+
+.teal {
+  background-color: #14b8a6;
+}
+
+.red {
+  background-color: #b91c1c;
+}
+
+.light-blue {
+  background-color: #0ea5e9;
+}
+
+.comment-box-container {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+}
+.comment-box-heading {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.initial-box {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-family: 25px;
+  text-align: center;
+  margin-left: 10px;
+}
+.initial {
+  color: white;
+}
+.comment-name {
+  font-weight: 700;
+  font-size: 20px;
+  color: #334155;
+  margin-left: 10px;
+}
+.time {
+  font-size: 13px;
+  color: #cbd2d9;
+  margin-left: 10px;
+}
+.text-note {
+  font-size: 18px;
+  color: #64748b;
+  flex-wrap: wrap;
+  text-align: center;
+}
+.comment-box-text {
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+}
+.like-container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 96%;
+}
+.delete-icon {
+  width: 50px;
+  height: 50px;
+}
+.like-icon {
+  width: 50px;
+  height: 50px;
+}
+.active {
+  color: #0b69ff;
+}
+.like-cont {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  width: 80vw;
+}
+.like {
+  font-size: 20px;
+  background-color: transparent;
+  border-style: none;
+}
+.separator {
+  border: 1px solid #94a3b8;
+  margin-top: 10px;
+  width: 90%;
+}
